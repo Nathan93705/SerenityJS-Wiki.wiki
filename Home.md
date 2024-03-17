@@ -6,6 +6,7 @@
 
 ## An example of what you can do with Serenity
 Making A Basic Plugin
+
 ```ts
 import type { Logger, PlayerSpawned, Serenity } from '@serenityjs/serenity';
 import { BasePlugin } from '@serenityjs/serenity';
@@ -62,10 +63,12 @@ IDE Software
 
 [GIT](https://git-scm.com/download)
 
+***
+
+### How to Install 
 
 ***
-### How to Install 
-***
+
 * Install with the terminal and GIT (Recommended)
 ```sh
 git clone https://github.com/SerenityJS/serenity.git # clone the project
@@ -74,6 +77,8 @@ yarn install # Installs Yarn
 yarn build # Builds The Project
 yarn dev # To Run The Server
 ```
+
+***
 
 * Install manually
 ```
@@ -85,6 +90,7 @@ yarn dev # To Run The Server
 6. Run "yarn build" to build the project
 7. Run "yarn dev" to start the server
 ```
+
 ***
 
 ### Discord
