@@ -1,4 +1,3 @@
-# Example
 ```ts
 import { ChatTypes, Text } from '@serenityjs/bedrock-protocol';
 import { Serenity } from '@serenityjs/serenity';
