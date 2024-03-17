@@ -2,7 +2,7 @@ At this moment their isnt a native way of registering command, but we can make a
 
 ***
 
-## registering command
+## Registering A Command
 ```ts
 import { Commands, Packet, PermissionLevel } from '@serenityjs/bedrock-protocol';
 
