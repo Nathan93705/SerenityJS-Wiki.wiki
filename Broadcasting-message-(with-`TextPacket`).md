@@ -1,6 +1,9 @@
 # Example
 ```ts
-function Broadcast(message: string): void {
+import { ChatTypes, Text } from '@serenityjs/bedrock-protocol';
+import { Serenity } from '@serenityjs/serenity';
+
+function Broadcast(message: string, serenity: Serenity): void {
 	const pkt = new Text();
 	pkt.type = ChatTypes.Raw;
 	pkt.message = message;
