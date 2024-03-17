@@ -4,7 +4,7 @@ If you return `false` on the event, It will be canceled.
 ***
 ```ts
 import { Packet } from '@serenityjs/bedrock-protocol';
-import { Serenity } from '@serenityjs/serenity';
+import type { Serenity } from '@serenityjs/serenity';
 
 //Only Needs To Be Ran Once
 function cancelEvents(serenity: Serenity): void {
