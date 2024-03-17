@@ -62,3 +62,6 @@ export default class SamplePlugin extends BasePlugin {
 	}
 }
 ```
+7. Start Your Server And Your Done
+***
+Now This Plugin Doesnt Have Any Functionality Yet, Its Just The Bare Bones. If You Want A Refrence Look At The [Sample Plugin](https://github.com/SerenityJS/sample-plugin)
