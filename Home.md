@@ -8,6 +8,7 @@
 Grab the network packet + Get IP Address & XUID
 ```ts
 import { Packet } from '@serenityjs/bedrock-protocol';
+
 serenity.network.on(Packet.Login, ({ session })=>{
 	const ip = session.identifier.address //Grabs Ip
 	let player = session.player //Grabs The Player Actor 
