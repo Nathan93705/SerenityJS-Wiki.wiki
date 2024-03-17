@@ -16,11 +16,13 @@ serenity.network.before(Packet.AvailableCommands, ({packet})=>{
 		subcommands: [],
 		overloads: []
 	}
-	packet.commands.push(command)
-	return true
+	packet.commands.push(command) // Add Command
+	return true // Make Sure Packets Isnt Stopped
 })
 serenity.network.before(Packet.CommandRequest, ({packet, session})=>{
+	// Checks If The Command Is The Example Command
 	if (packet.rawCommand.startsWith("/example")) {
+		// Gets The Player Actor
 		let player = session.player
 		player.sendMessage("Example command ran")
 		return false
