@@ -8,11 +8,11 @@
 Grab the network packet + Get IP Address & XUID
 ```ts
 serenity.network.on(Packet.Login, ({session, packet, bound})=>{
-	const ip = session.identifier.address
-	let player = session.player
-	const xuid = player.xuid
-	const username = player.username
-	console.log(`Connection: ${username}> IP=${ip}, XUID=${xuid}`);
+	const ip = session.identifier.address //Grabs Ip
+	let player = session.player //Grabs The Player Actor 
+	const xuid = player.xuid //Grabs The Xuid From Actor
+	const username = player.username //Grabs The Username From Actor
+	console.log(`Connection: ${username}> IP=${ip}, XUID=${xuid}`); //Logs Info To Console
 })
 ```
 
