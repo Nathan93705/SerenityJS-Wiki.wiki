@@ -1,7 +1,6 @@
-# Plugins
+# What Are Plugins?
 Plugins allows modification to the Serenity software while providing a full api to completely interact with the server.
 
-A Sample Plugin Can Be Found [Here](https://github.com/SerenityJS/sample-plugin)
 ***
 
 ## Making A Plugin
