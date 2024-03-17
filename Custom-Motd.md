@@ -4,7 +4,7 @@ serenity.server.motd = "Funny New Thing"
 ```
 Dynamic Motd
 ```ts
-import { Serenity } from '@serenityjs/serenity';
+import type { Serenity } from '@serenityjs/serenity';
 
 //Only Needs To Be Ran Once
 function startLoop(serenity: Serenity): void {
