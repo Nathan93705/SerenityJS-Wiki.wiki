@@ -6,7 +6,7 @@ Plugins allows modification to the Serenity software while providing a full api 
 ## Making A Plugin
 
 1. Make A Folder In The Plugins Directory
-2. Make A `manifest.json` file with the following, and replace the name and description
+2. Make A `package.json` file with the following, and replace the name and description
 ```json
 {
 	"name": "%plugin-name%",
