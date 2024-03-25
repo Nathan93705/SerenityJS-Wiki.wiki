@@ -45,7 +45,7 @@ IDE Software
 * Install with the terminal and GIT (Recommended)
 ```sh
 git clone https://github.com/SerenityJS/serenity.git # clone the project
-cd serenity # Enter to the bdsx directory
+cd serenity # Enter to the serenity directory
 yarn install # Installs Yarn
 yarn build # Builds The Project
 yarn dev # To Run The Server
